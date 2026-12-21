@@ -262,6 +262,8 @@ app.post("/api/admin/inquiries/:id/:action", async function (req, res) {
   res.json(item);
 });
 
-app.listen(PORT, function () {
+const PORT = process.env.PORT || 3000;
+
+app.listen(PORT, () => {
   console.log("Server running on port " + PORT);
 });
