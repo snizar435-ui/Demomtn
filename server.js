@@ -262,6 +262,6 @@ app.post("/api/admin/inquiries/:id/:action", async function (req, res) {
   res.json(item);
 });
 
-app.listen(PORT, function (3000) {
+app.listen(PORT, function () {
   console.log("Server running on port " + PORT);
 });
